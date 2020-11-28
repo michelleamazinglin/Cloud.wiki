@@ -1,7 +1,7 @@
 # MERN APP
 
-[Background and Overview](https://github.com/michelleamazinglin/testing/wiki/Background-and-Overview)
-[Functionality and MVP](https://github.com/michelleamazinglin/testing/wiki/Functionality-and-MVP)
+* [Background and Overview](https://github.com/michelleamazinglin/testing/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/michelleamazinglin/testing/wiki/Functionality-and-MVP)
 
 ## Background and Overview
 
