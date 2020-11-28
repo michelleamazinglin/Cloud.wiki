@@ -1,1 +1,1 @@
-Welcome to the testing wiki!
+Yes, I can edit
