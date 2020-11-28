@@ -3,7 +3,8 @@
 * [Background and Overview](https://github.com/michelleamazinglin/testing/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/michelleamazinglin/testing/wiki/Functionality-and-MVP)
 * [Group Members and Work Breakdown](https://github.com/michelleamazinglin/testing/wiki/Group-Members-and-Work-Breakdown)
-
+* [Technologies and Technical Challenges](https://github.com/michelleamazinglin/testing/wiki/Technologies-and-Technical-Challenges
+)
 
 ## Background and Overview
 
