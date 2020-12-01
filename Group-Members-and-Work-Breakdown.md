@@ -18,8 +18,5 @@
 > * breakdown the work flow
 
 *  ### Dec 1, 2020
-> * Tahmina Nizam:
-> * Michelle Lin:
-> * Christopher Lee:
-> * Jhiles Young:
+
 
