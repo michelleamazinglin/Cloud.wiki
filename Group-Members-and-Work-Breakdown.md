@@ -57,6 +57,7 @@
 > * theme
 > * live chat
 > * final css touch up
+> * profile picture for users
 
 *  ### Dec 4, 2020
 > * final touch up everything
