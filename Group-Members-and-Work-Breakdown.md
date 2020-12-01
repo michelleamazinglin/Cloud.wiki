@@ -12,3 +12,10 @@
 > * Before start of project, study MERN curriculum
 > * Implement User Auth
 > * Set up database
+
+*  ### Nov 30, 2020
+> * working on post feature together
+> * breakdown the work flow
+
+*  ### Dec 1, 2020
+> * 
