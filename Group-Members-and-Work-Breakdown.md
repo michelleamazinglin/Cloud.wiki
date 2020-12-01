@@ -35,4 +35,29 @@
 > * research on Audios
 > * research on color for better mental health.
 
+*  ### Dec 2, 2020
+> Michelle Lin:
+> * css for user auth(sign in & sign up)
+> * css for landing page
+> * css for login page
+> * draw other images
 
+> Tahmina Nizam:
+> * comments backend
+> * comments react and component
+
+> Christopher Lee:
+> * Implement on API for mental health resources
+
+> Jhiles Young:
+> * Implement on Audios
+> * Implement on color for better mental health.
+
+*  ### Dec 3, 2020
+> * theme
+> * live chat
+> * final css touch up
+
+*  ### Dec 4, 2020
+> * final touch up everything
+> * due
