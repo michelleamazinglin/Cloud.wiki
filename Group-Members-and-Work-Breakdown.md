@@ -1,8 +1,8 @@
 ## Group Members:
 * Tahmina Nizam: Backend
 * Michelle Lin: Frontend
-* Christopher Lee: flex
-* Jhiles Young: flex
+* Christopher Lee: Flex
+* Jhiles Young: Flex
 
 ***
 
