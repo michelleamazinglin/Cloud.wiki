@@ -5,6 +5,7 @@
 
 **2. USER AUTHORIZATION**
 >* Users can sign up, sign in, and log out
+>* demo login
 
 
 **3. POSTS (CLOUDS)**
