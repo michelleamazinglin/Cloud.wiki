@@ -1,5 +1,5 @@
 # MERN APP
-[MERN APP LIVE](https://cloudymind.herokuapp.com/)
+[MERN APP LIVE](https://cloudyom/)
 
 
 During the pandemic managing mental health can be seen as a global issue. In order to combat this, our team decided to create an application that will alleviate mental stress. We decided to create a safe space to allow users to speak freely and anonymously. Please try out our application and join our community dedicated to helping mental stress!
