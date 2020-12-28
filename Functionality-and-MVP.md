@@ -23,7 +23,7 @@
 
 
 **6. THEMES**
->*  Customizable background and audio player in order to suit user needs
+>*  build an audio player
 
 
 **7. Production README**
